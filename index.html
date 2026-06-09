@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>733 Temescal Way Media Gallery</title>
+  <style>
+    :root { --bg:#0b1020; --panel:#121933; --text:#e8ecf8; --muted:#9da8c7; --accent:#8ab4ff; --border:#253055; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background:linear-gradient(180deg,#0b1020,#10172b); color:var(--text); }
+    a { color:inherit; text-decoration:none; }
+    .wrap { max-width:1400px; margin:0 auto; padding:28px 20px 64px; }
+    .hero { display:grid; gap:18px; margin-bottom:26px; }
+    .hero-card { background:rgba(18,25,51,.88); border:1px solid var(--border); border-radius:18px; padding:22px; box-shadow:0 10px 30px rgba(0,0,0,.24); }
+    h1,h2 { margin:0 0 10px; }
+    p,li { color:var(--muted); line-height:1.5; }
+    .stats { display:flex; flex-wrap:wrap; gap:12px; margin-top:14px; }
+    .pill { background:#0c1328; border:1px solid var(--border); border-radius:999px; padding:8px 12px; color:var(--muted); font-size:14px; }
+    .links { display:flex; flex-wrap:wrap; gap:12px; margin-top:16px; }
+    .btn { background:var(--accent); color:#081226; font-weight:700; padding:10px 14px; border-radius:12px; }
+    .btn.secondary { background:#182345; color:var(--text); border:1px solid var(--border); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:16px; }
+    .card { background:rgba(18,25,51,.88); border:1px solid var(--border); border-radius:16px; overflow:hidden; box-shadow:0 8px 24px rgba(0,0,0,.20); }
+    .card img { width:100%; aspect-ratio:4/3; object-fit:cover; display:block; background:#0a0f20; }
+    .card .meta { padding:10px 12px 14px; display:grid; gap:4px; }
+    .card .meta span { color:var(--muted); font-size:13px; word-break:break-word; }
+    .section { margin-top:30px; }
+    .section-head { display:flex; justify-content:space-between; align-items:end; gap:16px; margin-bottom:14px; }
+    .section-head p { margin:0; }
+    .floorplan-preview { max-width:900px; width:100%; border-radius:18px; border:1px solid var(--border); background:#fff; display:block; }
+    .note { font-size:14px; }
+    footer { margin-top:34px; color:var(--muted); font-size:13px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <div class="hero-card">
+        <h1>733 Temescal Way, Redwood City, CA</h1>
+        <p>Zillow media archive captured from the listing page, including all listing photos, floor plan preview, and extracted 3D-tour panorama assets.</p>
+        <div class="stats">
+          <span class="pill">145 listing photos</span>
+          <span class="pill">1 floorplan preview</span>
+          <span class="pill">29 3D-tour panoramas</span>
+          <span class="pill">29 3D-tour thumbnails</span>
+        </div>
+        <div class="links">
+          <a class="btn" href="https://www.zillow.com/homedetails/733-Temescal-Way-Redwood-City-CA-94062/15589777_zpid/" target="_blank" rel="noopener">Open Zillow listing</a>
+          <a class="btn secondary" href="https://www.zillow.com/view-3d-home/3ea48438-75c5-4450-b4ca-359911a1c5f8" target="_blank" rel="noopener">Open Zillow 3D tour</a>
+          <a class="btn secondary" href="https://www.zillow.com/view-floor-plan/b4bffadc-9995-4f58-a5f5-f02cc199499c" target="_blank" rel="noopener">Open Zillow floorplan viewer</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <h2>Floor plan</h2>
+          <p class="note">Saved as the preview image exposed on the listing page. Zillow's dedicated floorplan viewer returned a 404 shell during automation.</p>
+        </div>
+      </div>
+      <a href="floorplan/floorplan_preview.png" target="_blank" rel="noopener">
+        <img class="floorplan-preview" src="floorplan/floorplan_preview.png" alt="Floor plan preview">
+      </a>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <h2>Listing photos</h2>
+          <p>Highest-resolution photo variant available from the page state for each of the 145 listing images.</p>
+        </div>
+      </div>
+      <div class="grid"><a class="card photo" href="photos/photo_001_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_001_1536.webp" alt="Listing photo 1">
+      <div class="meta"><strong>Photo 1</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_002_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_002_1536.webp" alt="Listing photo 2">
+      <div class="meta"><strong>Photo 2</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_003_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_003_1536.webp" alt="Listing photo 3">
+      <div class="meta"><strong>Photo 3</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_004_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_004_1536.webp" alt="Listing photo 4">
+      <div class="meta"><strong>Photo 4</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_005_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_005_1536.webp" alt="Listing photo 5">
+      <div class="meta"><strong>Photo 5</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_006_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_006_1536.webp" alt="Listing photo 6">
+      <div class="meta"><strong>Photo 6</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_007_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_007_1536.webp" alt="Listing photo 7">
+      <div class="meta"><strong>Photo 7</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_008_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_008_1536.webp" alt="Listing photo 8">
+      <div class="meta"><strong>Photo 8</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_009_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_009_1536.webp" alt="Listing photo 9">
+      <div class="meta"><strong>Photo 9</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_010_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_010_1536.webp" alt="Listing photo 10">
+      <div class="meta"><strong>Photo 10</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_011_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_011_1536.webp" alt="Listing photo 11">
+      <div class="meta"><strong>Photo 11</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_012_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_012_1536.webp" alt="Listing photo 12">
+      <div class="meta"><strong>Photo 12</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_013_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_013_1536.webp" alt="Listing photo 13">
+      <div class="meta"><strong>Photo 13</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_014_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_014_1536.webp" alt="Listing photo 14">
+      <div class="meta"><strong>Photo 14</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_015_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_015_1536.webp" alt="Listing photo 15">
+      <div class="meta"><strong>Photo 15</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_016_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_016_1536.webp" alt="Listing photo 16">
+      <div class="meta"><strong>Photo 16</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_017_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_017_1536.webp" alt="Listing photo 17">
+      <div class="meta"><strong>Photo 17</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_018_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_018_1536.webp" alt="Listing photo 18">
+      <div class="meta"><strong>Photo 18</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_019_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_019_1536.webp" alt="Listing photo 19">
+      <div class="meta"><strong>Photo 19</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_020_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_020_1536.webp" alt="Listing photo 20">
+      <div class="meta"><strong>Photo 20</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_021_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_021_1536.webp" alt="Listing photo 21">
+      <div class="meta"><strong>Photo 21</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_022_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_022_1536.webp" alt="Listing photo 22">
+      <div class="meta"><strong>Photo 22</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_023_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_023_1536.webp" alt="Listing photo 23">
+      <div class="meta"><strong>Photo 23</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_024_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_024_1536.webp" alt="Listing photo 24">
+      <div class="meta"><strong>Photo 24</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_025_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_025_1536.webp" alt="Listing photo 25">
+      <div class="meta"><strong>Photo 25</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_026_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_026_1536.webp" alt="Listing photo 26">
+      <div class="meta"><strong>Photo 26</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_027_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_027_1536.webp" alt="Listing photo 27">
+      <div class="meta"><strong>Photo 27</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_028_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_028_1536.webp" alt="Listing photo 28">
+      <div class="meta"><strong>Photo 28</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_029_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_029_1536.webp" alt="Listing photo 29">
+      <div class="meta"><strong>Photo 29</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_030_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_030_1536.webp" alt="Listing photo 30">
+      <div class="meta"><strong>Photo 30</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_031_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_031_1536.webp" alt="Listing photo 31">
+      <div class="meta"><strong>Photo 31</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_032_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_032_1536.webp" alt="Listing photo 32">
+      <div class="meta"><strong>Photo 32</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_033_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_033_1536.webp" alt="Listing photo 33">
+      <div class="meta"><strong>Photo 33</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_034_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_034_1536.webp" alt="Listing photo 34">
+      <div class="meta"><strong>Photo 34</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_035_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_035_1536.webp" alt="Listing photo 35">
+      <div class="meta"><strong>Photo 35</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_036_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_036_1536.webp" alt="Listing photo 36">
+      <div class="meta"><strong>Photo 36</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_037_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_037_1536.webp" alt="Listing photo 37">
+      <div class="meta"><strong>Photo 37</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_038_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_038_1536.webp" alt="Listing photo 38">
+      <div class="meta"><strong>Photo 38</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_039_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_039_1536.webp" alt="Listing photo 39">
+      <div class="meta"><strong>Photo 39</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_040_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_040_1536.webp" alt="Listing photo 40">
+      <div class="meta"><strong>Photo 40</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_041_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_041_1536.webp" alt="Listing photo 41">
+      <div class="meta"><strong>Photo 41</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_042_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_042_1536.webp" alt="Listing photo 42">
+      <div class="meta"><strong>Photo 42</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_043_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_043_1536.webp" alt="Listing photo 43">
+      <div class="meta"><strong>Photo 43</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_044_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_044_1536.webp" alt="Listing photo 44">
+      <div class="meta"><strong>Photo 44</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_045_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_045_1536.webp" alt="Listing photo 45">
+      <div class="meta"><strong>Photo 45</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_046_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_046_1536.webp" alt="Listing photo 46">
+      <div class="meta"><strong>Photo 46</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_047_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_047_1536.webp" alt="Listing photo 47">
+      <div class="meta"><strong>Photo 47</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_048_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_048_1536.webp" alt="Listing photo 48">
+      <div class="meta"><strong>Photo 48</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_049_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_049_1536.webp" alt="Listing photo 49">
+      <div class="meta"><strong>Photo 49</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_050_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_050_1536.webp" alt="Listing photo 50">
+      <div class="meta"><strong>Photo 50</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_051_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_051_1536.webp" alt="Listing photo 51">
+      <div class="meta"><strong>Photo 51</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_052_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_052_1536.webp" alt="Listing photo 52">
+      <div class="meta"><strong>Photo 52</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_053_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_053_1536.webp" alt="Listing photo 53">
+      <div class="meta"><strong>Photo 53</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_054_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_054_1536.webp" alt="Listing photo 54">
+      <div class="meta"><strong>Photo 54</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_055_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_055_1536.webp" alt="Listing photo 55">
+      <div class="meta"><strong>Photo 55</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_056_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_056_1536.webp" alt="Listing photo 56">
+      <div class="meta"><strong>Photo 56</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_057_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_057_1536.webp" alt="Listing photo 57">
+      <div class="meta"><strong>Photo 57</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_058_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_058_1536.webp" alt="Listing photo 58">
+      <div class="meta"><strong>Photo 58</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_059_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_059_1536.webp" alt="Listing photo 59">
+      <div class="meta"><strong>Photo 59</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_060_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_060_1536.webp" alt="Listing photo 60">
+      <div class="meta"><strong>Photo 60</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_061_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_061_1536.webp" alt="Listing photo 61">
+      <div class="meta"><strong>Photo 61</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_062_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_062_1536.webp" alt="Listing photo 62">
+      <div class="meta"><strong>Photo 62</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_063_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_063_1536.webp" alt="Listing photo 63">
+      <div class="meta"><strong>Photo 63</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_064_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_064_1536.webp" alt="Listing photo 64">
+      <div class="meta"><strong>Photo 64</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_065_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_065_1536.webp" alt="Listing photo 65">
+      <div class="meta"><strong>Photo 65</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_066_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_066_1536.webp" alt="Listing photo 66">
+      <div class="meta"><strong>Photo 66</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_067_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_067_1536.webp" alt="Listing photo 67">
+      <div class="meta"><strong>Photo 67</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_068_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_068_1536.webp" alt="Listing photo 68">
+      <div class="meta"><strong>Photo 68</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_069_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_069_1536.webp" alt="Listing photo 69">
+      <div class="meta"><strong>Photo 69</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_070_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_070_1536.webp" alt="Listing photo 70">
+      <div class="meta"><strong>Photo 70</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_071_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_071_1536.webp" alt="Listing photo 71">
+      <div class="meta"><strong>Photo 71</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_072_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_072_1536.webp" alt="Listing photo 72">
+      <div class="meta"><strong>Photo 72</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_073_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_073_1536.webp" alt="Listing photo 73">
+      <div class="meta"><strong>Photo 73</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_074_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_074_1536.webp" alt="Listing photo 74">
+      <div class="meta"><strong>Photo 74</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_075_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_075_1536.webp" alt="Listing photo 75">
+      <div class="meta"><strong>Photo 75</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_076_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_076_1536.webp" alt="Listing photo 76">
+      <div class="meta"><strong>Photo 76</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_077_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_077_1536.webp" alt="Listing photo 77">
+      <div class="meta"><strong>Photo 77</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_078_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_078_1536.webp" alt="Listing photo 78">
+      <div class="meta"><strong>Photo 78</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_079_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_079_1536.webp" alt="Listing photo 79">
+      <div class="meta"><strong>Photo 79</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_080_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_080_1536.webp" alt="Listing photo 80">
+      <div class="meta"><strong>Photo 80</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_081_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_081_1536.webp" alt="Listing photo 81">
+      <div class="meta"><strong>Photo 81</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_082_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_082_1536.webp" alt="Listing photo 82">
+      <div class="meta"><strong>Photo 82</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_083_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_083_1536.webp" alt="Listing photo 83">
+      <div class="meta"><strong>Photo 83</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_084_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_084_1536.webp" alt="Listing photo 84">
+      <div class="meta"><strong>Photo 84</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_085_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_085_1536.webp" alt="Listing photo 85">
+      <div class="meta"><strong>Photo 85</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_086_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_086_1536.webp" alt="Listing photo 86">
+      <div class="meta"><strong>Photo 86</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_087_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_087_1536.webp" alt="Listing photo 87">
+      <div class="meta"><strong>Photo 87</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_088_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_088_1536.webp" alt="Listing photo 88">
+      <div class="meta"><strong>Photo 88</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_089_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_089_1536.webp" alt="Listing photo 89">
+      <div class="meta"><strong>Photo 89</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_090_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_090_1536.webp" alt="Listing photo 90">
+      <div class="meta"><strong>Photo 90</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_091_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_091_1536.webp" alt="Listing photo 91">
+      <div class="meta"><strong>Photo 91</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_092_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_092_1536.webp" alt="Listing photo 92">
+      <div class="meta"><strong>Photo 92</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_093_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_093_1536.webp" alt="Listing photo 93">
+      <div class="meta"><strong>Photo 93</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_094_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_094_1536.webp" alt="Listing photo 94">
+      <div class="meta"><strong>Photo 94</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_095_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_095_1536.webp" alt="Listing photo 95">
+      <div class="meta"><strong>Photo 95</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_096_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_096_1536.webp" alt="Listing photo 96">
+      <div class="meta"><strong>Photo 96</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_097_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_097_1536.webp" alt="Listing photo 97">
+      <div class="meta"><strong>Photo 97</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_098_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_098_1536.webp" alt="Listing photo 98">
+      <div class="meta"><strong>Photo 98</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_099_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_099_1536.webp" alt="Listing photo 99">
+      <div class="meta"><strong>Photo 99</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_100_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_100_1536.webp" alt="Listing photo 100">
+      <div class="meta"><strong>Photo 100</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_101_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_101_1536.webp" alt="Listing photo 101">
+      <div class="meta"><strong>Photo 101</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_102_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_102_1536.webp" alt="Listing photo 102">
+      <div class="meta"><strong>Photo 102</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_103_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_103_1536.webp" alt="Listing photo 103">
+      <div class="meta"><strong>Photo 103</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_104_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_104_1536.webp" alt="Listing photo 104">
+      <div class="meta"><strong>Photo 104</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_105_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_105_1536.webp" alt="Listing photo 105">
+      <div class="meta"><strong>Photo 105</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_106_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_106_1536.webp" alt="Listing photo 106">
+      <div class="meta"><strong>Photo 106</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_107_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_107_1536.webp" alt="Listing photo 107">
+      <div class="meta"><strong>Photo 107</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_108_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_108_1536.webp" alt="Listing photo 108">
+      <div class="meta"><strong>Photo 108</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_109_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_109_1536.webp" alt="Listing photo 109">
+      <div class="meta"><strong>Photo 109</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_110_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_110_1536.webp" alt="Listing photo 110">
+      <div class="meta"><strong>Photo 110</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_111_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_111_1536.webp" alt="Listing photo 111">
+      <div class="meta"><strong>Photo 111</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_112_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_112_1536.webp" alt="Listing photo 112">
+      <div class="meta"><strong>Photo 112</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_113_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_113_1536.webp" alt="Listing photo 113">
+      <div class="meta"><strong>Photo 113</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_114_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_114_1536.webp" alt="Listing photo 114">
+      <div class="meta"><strong>Photo 114</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_115_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_115_1536.webp" alt="Listing photo 115">
+      <div class="meta"><strong>Photo 115</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_116_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_116_1536.webp" alt="Listing photo 116">
+      <div class="meta"><strong>Photo 116</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_117_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_117_1536.webp" alt="Listing photo 117">
+      <div class="meta"><strong>Photo 117</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_118_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_118_1536.webp" alt="Listing photo 118">
+      <div class="meta"><strong>Photo 118</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_119_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_119_1536.webp" alt="Listing photo 119">
+      <div class="meta"><strong>Photo 119</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_120_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_120_1536.webp" alt="Listing photo 120">
+      <div class="meta"><strong>Photo 120</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_121_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_121_1536.webp" alt="Listing photo 121">
+      <div class="meta"><strong>Photo 121</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_122_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_122_1536.webp" alt="Listing photo 122">
+      <div class="meta"><strong>Photo 122</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_123_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_123_1536.webp" alt="Listing photo 123">
+      <div class="meta"><strong>Photo 123</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_124_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_124_1536.webp" alt="Listing photo 124">
+      <div class="meta"><strong>Photo 124</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_125_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_125_1536.webp" alt="Listing photo 125">
+      <div class="meta"><strong>Photo 125</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_126_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_126_1536.webp" alt="Listing photo 126">
+      <div class="meta"><strong>Photo 126</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_127_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_127_1536.webp" alt="Listing photo 127">
+      <div class="meta"><strong>Photo 127</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_128_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_128_1536.webp" alt="Listing photo 128">
+      <div class="meta"><strong>Photo 128</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_129_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_129_1536.webp" alt="Listing photo 129">
+      <div class="meta"><strong>Photo 129</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_130_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_130_1536.webp" alt="Listing photo 130">
+      <div class="meta"><strong>Photo 130</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_131_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_131_1536.webp" alt="Listing photo 131">
+      <div class="meta"><strong>Photo 131</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_132_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_132_1536.webp" alt="Listing photo 132">
+      <div class="meta"><strong>Photo 132</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_133_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_133_1536.webp" alt="Listing photo 133">
+      <div class="meta"><strong>Photo 133</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_134_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_134_1536.webp" alt="Listing photo 134">
+      <div class="meta"><strong>Photo 134</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_135_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_135_1536.webp" alt="Listing photo 135">
+      <div class="meta"><strong>Photo 135</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_136_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_136_1536.webp" alt="Listing photo 136">
+      <div class="meta"><strong>Photo 136</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_137_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_137_1536.webp" alt="Listing photo 137">
+      <div class="meta"><strong>Photo 137</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_138_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_138_1536.webp" alt="Listing photo 138">
+      <div class="meta"><strong>Photo 138</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_139_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_139_1536.webp" alt="Listing photo 139">
+      <div class="meta"><strong>Photo 139</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_140_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_140_1536.webp" alt="Listing photo 140">
+      <div class="meta"><strong>Photo 140</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_141_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_141_1536.webp" alt="Listing photo 141">
+      <div class="meta"><strong>Photo 141</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_142_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_142_1536.webp" alt="Listing photo 142">
+      <div class="meta"><strong>Photo 142</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_143_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_143_1536.webp" alt="Listing photo 143">
+      <div class="meta"><strong>Photo 143</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_144_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_144_1536.webp" alt="Listing photo 144">
+      <div class="meta"><strong>Photo 144</strong><span>1536w webp</span></div>
+    </a><a class="card photo" href="photos/photo_145_1536.webp" target="_blank" rel="noopener">
+      <img loading="lazy" src="photos/photo_145_1536.webp" alt="Listing photo 145">
+      <div class="meta"><strong>Photo 145</strong><span>1536w webp</span></div>
+    </a></div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <h2>3D-tour panoramas</h2>
+          <p>Extracted panorama JPGs and room thumbnails from the Zillow 3D Home data model.</p>
+        </div>
+      </div>
+      <div class="grid"><a class="card pano" href="3d_tour/panos_4k/01_Primary bedroom_3045515794.jpg" target="_blank" rel="noopener">
+      <img loading="lazy" src="3d_tour/thumbnails/01_Primary bedroom_3045515794_thumb.jpg" alt="Primary bedroom">
+      <div class="meta"><strong>Primary bedroom</strong><span>Pano 1 · 3045515794</span></div>
+    </a><a class="card pano" href="3d_tour/panos_4k/02_Primary bathroom_6774e9a95e.jpg" target="_blank" rel="noopener">
+      <img loading="lazy" src="3d_tour/thumbnails/02_Primary bathroom_6774e9a95e_thumb.jpg" alt="Primary bathroom">
+      <div class="meta"><strong>Primary bathroom</strong><span>Pano 2 · 6774e9a95e</span></div>
+    </a><a class="card pano" href="3d_tour/panos_4k/03_Hallway_b3c809885d.jpg" target="_blank" rel="noopener">
+      <img loading="lazy" src="3d_tour/thumbnails/03_Hallway_b3c809885d_thumb.jpg" alt="Hallway">
+      <div class="meta"><strong>Hallway</strong><span>Pano 3 · b3c809885d</span></div>
+    </a><a class="card pano" href="3d_tour/panos_4k/04_Hallway_eaea4e45f9.jpg" target="_blank" rel="noopener">
+      <img loading="lazy" src="3d_tour/thumbnails/04_Hallway_eaea4e45f9_thumb.jpg" alt="Hallway">
+      <div class="meta"><strong>Hallway</strong><span>Pano 4 · eaea4e45f9</span></div>
+    </a><a class="card pano" href="3d_tour/panos_4k/05_Hallway_5bb41cc77b.jpg" target="_blank" rel="noopener">
+      <img loading="lazy" src="3d_tour/thumbnails/05_Hallway_5bb41cc77b_thumb.jpg" alt="Hallway">
+      <div class="meta"><strong>Hallway</strong><span>Pano 5 · 5bb41cc77b</span></div>
+    </a><a class="card pano" href="3d_tour/panos_4k/06_Living room_2604ec4eff.jpg" target="_blank" rel="noopener">
+      <img loading="lazy" src="3d_tour/thumbnails/06_Living room_2604ec4eff_thumb.jpg" alt="Living room">
+      <div class="meta"><strong>Living room</strong><span>Pano 6 · 2604ec4eff</span></div>
+    </a><a class="card pano" href="3d_tour/panos_4k/07_Bathroom_eaafc8ddf4.jpg" target="_blank" rel="noopener">
+      <img loading="lazy" src="3d_tour/thumbnails/07_Bathroom_eaafc8ddf4_thumb.jpg" alt="Bathroom">
+      <div class="meta"><strong>Bathroom</strong><span>Pano 7 · eaafc8ddf4</span></div>
+    </a><a class="card pano" href="3d_tour/panos_4k/08_Balcony_ed1a44fd3a.jpg" target="_blank" rel="noopener">
+      <img loading="lazy" src="3d_tour/thumbnails/08_Balcony_ed1a44fd3a_thumb.jpg" alt="Balcony">
+      <div class="meta"><strong>Balcony</strong><span>Pano 8 · ed1a44fd3a</span></div>
+    </a><a class="card pano" href="3d_tour/panos_4k/09_Bedroom_837b02cbc6.jpg" target="_blank" rel="noopener">
+      <img loading="lazy" src="3d_tour/thumbnails/09_Bedroom_837b02cbc6_thumb.jpg" alt="Bedroom">
+      <div class="meta"><strong>Bedroom</strong><span>Pano 9 · 837b02cbc6</span></div>
+    </a><a class="card pano" href="3d_tour/panos_4k/10_Office_365aa5985a.jpg" target="_blank" rel="noopener">
+      <img loading="lazy" src="3d_tour/thumbnails/10_Office_365aa5985a_thumb.jpg" alt="Office">
+      <div class="meta"><strong>Office</strong><span>Pano 10 · 365aa5985a</span></div>
+    </a><a class="card pano" href="3d_tour/panos_4k/11_Hallway_1437155b07.jpg" target="_blank" rel="noopener">
+      <img loading="lazy" src="3d_tour/thumbnails/11_Hallway_1437155b07_thumb.jpg" alt="Hallway">
+      <div class="meta"><strong>Hallway</strong><span>Pano 11 · 1437155b07</span></div>
+    </a><a class="card pano" href="3d_tour/panos_4k/12_Foyer_1278f3cc36.jpg" target="_blank" rel="noopener">
+      <img loading="lazy" src="3d_tour/thumbnails/12_Foyer_1278f3cc36_thumb.jpg" alt="Foyer">
+      <div class="meta"><strong>Foyer</strong><span>Pano 12 · 1278f3cc36</span></div>
+    </a><a class="card pano" href="3d_tour/panos_4k/13_Dining room_ffd7b02159.jpg" target="_blank" rel="noopener">
+      <img loading="lazy" src="3d_tour/thumbnails/13_Dining room_ffd7b02159_thumb.jpg" alt="Dining room">
+      <div class="meta"><strong>Dining room</strong><span>Pano 13 · ffd7b02159</span></div>
+    </a><a class="card pano" href="3d_tour/panos_4k/14_Living room_6ed2aba3ea.jpg" target="_blank" rel="noopener">
+      <img loading="lazy" src="3d_tour/thumbnails/14_Living room_6ed2aba3ea_thumb.jpg" alt="Living room">
+      <div class="meta"><strong>Living room</strong><span>Pano 14 · 6ed2aba3ea</span></div>
+    </a><a class="card pano" href="3d_tour/panos_4k/15_Kitchen_67a2a8f6fc.jpg" target="_blank" rel="noopener">
+      <img loading="lazy" src="3d_tour/thumbnails/15_Kitchen_67a2a8f6fc_thumb.jpg" alt="Kitchen">
+      <div class="meta"><strong>Kitchen</strong><span>Pano 15 · 67a2a8f6fc</span></div>
+    </a><a class="card pano" href="3d_tour/panos_4k/16_Kitchen_e351033d50.jpg" target="_blank" rel="noopener">
+      <img loading="lazy" src="3d_tour/thumbnails/16_Kitchen_e351033d50_thumb.jpg" alt="Kitchen">
+      <div class="meta"><strong>Kitchen</strong><span>Pano 16 · e351033d50</span></div>
+    </a><a class="card pano" href="3d_tour/panos_4k/17_Dining room_ab1bb1c0f0.jpg" target="_blank" rel="noopener">
+      <img loading="lazy" src="3d_tour/thumbnails/17_Dining room_ab1bb1c0f0_thumb.jpg" alt="Dining room">
+      <div class="meta"><strong>Dining room</strong><span>Pano 17 · ab1bb1c0f0</span></div>
+    </a><a class="card pano" href="3d_tour/panos_4k/18_Hallway_b6402ab59c.jpg" target="_blank" rel="noopener">
+      <img loading="lazy" src="3d_tour/thumbnails/18_Hallway_b6402ab59c_thumb.jpg" alt="Hallway">
+      <div class="meta"><strong>Hallway</strong><span>Pano 18 · b6402ab59c</span></div>
+    </a><a class="card pano" href="3d_tour/panos_4k/19_Bathroom_de91889d40.jpg" target="_blank" rel="noopener">
+      <img loading="lazy" src="3d_tour/thumbnails/19_Bathroom_de91889d40_thumb.jpg" alt="Bathroom">
+      <div class="meta"><strong>Bathroom</strong><span>Pano 19 · de91889d40</span></div>
+    </a><a class="card pano" href="3d_tour/panos_4k/20_Laundry room_e06654adab.jpg" target="_blank" rel="noopener">
+      <img loading="lazy" src="3d_tour/thumbnails/20_Laundry room_e06654adab_thumb.jpg" alt="Laundry room">
+      <div class="meta"><strong>Laundry room</strong><span>Pano 20 · e06654adab</span></div>
+    </a><a class="card pano" href="3d_tour/panos_4k/21_Living room_8e47654bed.jpg" target="_blank" rel="noopener">
+      <img loading="lazy" src="3d_tour/thumbnails/21_Living room_8e47654bed_thumb.jpg" alt="Living room">
+      <div class="meta"><strong>Living room</strong><span>Pano 21 · 8e47654bed</span></div>
+    </a><a class="card pano" href="3d_tour/panos_4k/22_Stair landing_d4c684f4f4.jpg" target="_blank" rel="noopener">
+      <img loading="lazy" src="3d_tour/thumbnails/22_Stair landing_d4c684f4f4_thumb.jpg" alt="Stair landing">
+      <div class="meta"><strong>Stair landing</strong><span>Pano 22 · d4c684f4f4</span></div>
+    </a><a class="card pano" href="3d_tour/panos_4k/23_Stair landing_1585eff6c6.jpg" target="_blank" rel="noopener">
+      <img loading="lazy" src="3d_tour/thumbnails/23_Stair landing_1585eff6c6_thumb.jpg" alt="Stair landing">
+      <div class="meta"><strong>Stair landing</strong><span>Pano 23 · 1585eff6c6</span></div>
+    </a><a class="card pano" href="3d_tour/panos_4k/24_Entrance_fe74f0ebe1.jpg" target="_blank" rel="noopener">
+      <img loading="lazy" src="3d_tour/thumbnails/24_Entrance_fe74f0ebe1_thumb.jpg" alt="Entrance">
+      <div class="meta"><strong>Entrance</strong><span>Pano 24 · fe74f0ebe1</span></div>
+    </a><a class="card pano" href="3d_tour/panos_4k/25_Bedroom_9f72ff5773.jpg" target="_blank" rel="noopener">
+      <img loading="lazy" src="3d_tour/thumbnails/25_Bedroom_9f72ff5773_thumb.jpg" alt="Bedroom">
+      <div class="meta"><strong>Bedroom</strong><span>Pano 25 · 9f72ff5773</span></div>
+    </a><a class="card pano" href="3d_tour/panos_4k/26_Bedroom_95a6480e66.jpg" target="_blank" rel="noopener">
+      <img loading="lazy" src="3d_tour/thumbnails/26_Bedroom_95a6480e66_thumb.jpg" alt="Bedroom">
+      <div class="meta"><strong>Bedroom</strong><span>Pano 26 · 95a6480e66</span></div>
+    </a><a class="card pano" href="3d_tour/panos_4k/27_Bathroom_89c69a84d0.jpg" target="_blank" rel="noopener">
+      <img loading="lazy" src="3d_tour/thumbnails/27_Bathroom_89c69a84d0_thumb.jpg" alt="Bathroom">
+      <div class="meta"><strong>Bathroom</strong><span>Pano 27 · 89c69a84d0</span></div>
+    </a><a class="card pano" href="3d_tour/panos_4k/28_Sauna_09391ff948.jpg" target="_blank" rel="noopener">
+      <img loading="lazy" src="3d_tour/thumbnails/28_Sauna_09391ff948_thumb.jpg" alt="Sauna">
+      <div class="meta"><strong>Sauna</strong><span>Pano 28 · 09391ff948</span></div>
+    </a><a class="card pano" href="3d_tour/panos_4k/29_Backyard_695dba4c45.jpg" target="_blank" rel="noopener">
+      <img loading="lazy" src="3d_tour/thumbnails/29_Backyard_695dba4c45_thumb.jpg" alt="Backyard">
+      <div class="meta"><strong>Backyard</strong><span>Pano 29 · 695dba4c45</span></div>
+    </a></div>
+    </section>
+
+    <footer>
+      Generated from local archive files in <code>~/Documents/7330temescal-way</code>.
+    </footer>
+  </div>
+</body>
+</html>
